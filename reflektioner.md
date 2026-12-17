@@ -1,6 +1,8 @@
 ## reflektioner över uppsättning,  uppgift 1:
 
 Har valt att utföra labben hos stationära dator. 
+Av säkerhetsskäl så har jag valt att täcka över visa delar på de bilder jag kommer att använda för dokumentation
+
 Har hittills arbetat med laptop för alla virtuella arbeten men eftersom den är långsammare för att ladda ner viktiga
 funktioner och verktyg så börjar jag från 0 med denna labb.
 
@@ -18,5 +20,20 @@ Nfs-server och respektive nfs-klient (1 och 2).
 
 Jag går även igeonm anteckningar från lektionerna över vad som fortsätter, så som firewall öppning och montering.
 
+Anteckningarna och minne på lektionerna hjälpte att hitta rätt till de rader som gällde för mitt arbete.
 
+Har lyckats öppna upp brandväggen och dela /srv/share samt montera /mnt/share hos server respektive klienter.
+Var tvungen att göra chmod på /srv/share och någon mer för att kunna läsa mellan maskinerna.
+
+Då jag har lite tendens att skriva snabbt så har jag fått några felmeddelanden som, som tur var, bara gällde att jag missat någon bokstav eller skrivit någon bokstav extra,
+coolt att det är så spellsensitive.
+
+Kanske inte bästa idén, men har valt att inte göra VM-erna ssh inloggning utan lösenord, har alltid säkerhet i första tanken och vill undvika att senare glömma bort det lösenord jag satt upp.
+
+Testat mig fram med att göra echo "meddelande" > /srv/share / /mnt/share med tre olika text filer som jag lyckades göra cat på mellan varandra.
+Att använda VSCode gör hela arbetet mycket bekvämligare och roligare att arbeta med, att kunna ha flera terminaler som fönster och att jag kan bekvämt skriva in text i filerna och sedan spara får mig även att bli lugnare med dokumentation och funderingar.
+
+Ligger dock dåligt med tid så jag hoppas att jag hinner bli klar med allt plus bonus frågan, funderar under tiden över hur jag kommer få in 10 minuter max av video.
+
+Medans jag satte upp allt installerade jag även Vagrant och har ansible kvar att fixa. Jag passar även på att gå igenom lektions repositoryn.
 
