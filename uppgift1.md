@@ -20,9 +20,13 @@ sudo dnf install nfs-utils
 möjliga problem med DHCP som ger ut nya IP-addresser, alltså valde jag att sätta upp fasta IP-adresser för VM
 
 ![Host-Only_Adapter](Images/HostOnly.png)
+![Host-Only-Network](Images/HostOnly2.png)
 
 - Startat VM och SSH:a in
 - Användning av LLM för att sätta upp fast IP och felsökning
+
+## Kloning av VM
+
 - Klonat VM för att kunna göra Server, Klient1 och Klient2 utifrån krav från uppgift.
 - Startat varje VM en åt gången för att ändra dess hostnamn och IP-adresserna
 

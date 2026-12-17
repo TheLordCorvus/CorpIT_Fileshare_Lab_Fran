@@ -12,24 +12,18 @@ Vagrant.configure("2") do |config|
     config.vm.define "corpit-nfs-server-iac" do |s|
         s.vm.hostname = "corpit-nfs-server-iac"
         s.vm.network "private_network", ip: "192.168.56.30"
-        s.vm.provider "virtualbox" do |vb|
-            vb.customize ["modifyvm", :id, "--nictype2", "virtio"]
-        end
+
     end
 
     config.vm.define "corpit-nfs-client1-iac" do |s|
         s.vm.hostname = "corpit-nfs-client1-iac"
         s.vm.network "private_network", ip: "192.168.56.31"
-        s.vm.provider "virtualbox" do |vb|
-            vb.customize ["modifyvm", :id, "--nictype2", "virtio"]
-        end
+       
     end
 
     config.vm.define "corpit-nfs-client2-iac" do |s|
         s.vm.hostname = "corpit-nfs-client2-iac"
         s.vm.network "private_network", ip: "192.168.56.32"
-        s.vm.provider "virtualbox" do |vb|
-            vb.customize ["modifyvm", :id, "--nictype2", "virtio"]
-        end
+
     end
 end
