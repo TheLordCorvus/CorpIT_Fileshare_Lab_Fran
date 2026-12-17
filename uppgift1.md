@@ -18,6 +18,9 @@ sudo dnf install nfs-utils
 
 - Nerstängning av VM för att konfiguerera en Adapter 2 för att göra den Host-Only, planerat för att undvika
 möjliga problem med DHCP som ger ut nya IP-addresser, alltså valde jag att sätta upp fasta IP-adresser för VM
+
+![Host-Only_Adapter](Images/HostOnly.png)
+
 - Startat VM och SSH:a in
 - Användning av LLM för att sätta upp fast IP och felsökning
 - Klonat VM för att kunna göra Server, Klient1 och Klient2 utifrån krav från uppgift.
