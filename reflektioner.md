@@ -47,4 +47,15 @@ Jag har satt upp tre maskiner på filen, en för nfs och två klienter.
 
 ## Reflektioner över uppgift 3:
 
+Det som verkade enklare blev mer komplicerat. Att jag använt mig av lite annat konfiguration med detta fasta IP, och felsökning med LLM då jag inte kunde få in rätt
+kopiering av nycklar har gjort att jag behövt luta mig mer på LLM.
+
+Har behövt göra ändringar i inventory.ini och nfs.yml filerna för att det ska kunna köra ansible och identifiera rätt.
+
+Tydligen var det lite mer komplicerat att fixa, fick även fel med att skriva en dublett i yml filen vilket orsakade även fel.
+Notering: Om en kodbit upprepas så kommer det att orsaka fel.
+
+Lyckades göra klart uppgiften och med felsökningen även verifiera att filer som skapades dök upp i klienterna, dock är den kommandot skrivet från LLM
+för att jag blev stressad, kommer nog testa egna filer senare efter att uppgiften blir klar.
+
 ## Reflektioner över uppgift 4:
