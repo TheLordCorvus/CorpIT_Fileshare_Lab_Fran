@@ -59,3 +59,6 @@ Lyckades göra klart uppgiften och med felsökningen även verifiera att filer s
 för att jag blev stressad, kommer nog testa egna filer senare efter att uppgiften blir klar.
 
 ## Reflektioner över uppgift 4:
+
+Tror att denna uppgift har varit ungefär lättare än andra men eftersom man kunde stödja sig mer med LLM, den var ändå rolig att arbeta med
+Dock började jag med vagrant nfs server och fick lite strul där, så valde att gå tillbaka till första nfs servern och där gick det smidigt.
