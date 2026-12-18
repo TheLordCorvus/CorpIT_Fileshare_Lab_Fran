@@ -52,7 +52,8 @@
     - name: Configure /etc/exports
       ansible.builtin.lineinfile: # ensure a line exists - idempotent
         path: /etc/exports
-        line: "{{ nfs_export_path }} {{ nfs_client_ip }}(rw,sync,no_subtree_check)"
+        regexp: ^{{ nfs_export_path }} {{ hostvars[item]['ansible_host'] }}\b
+        line: "{{ nfs_export_path }} {{ hostvars[item]['ansible_host'] }}(rw,sync,no_subtree_check)"
         create: true # create file if it doesn't exist
       loop: "{{ groups['nfs_client'] }}" # loops through every host in the nfs_client group
       notify: Re-export shares # trigger handler -> run exportfs -ra
