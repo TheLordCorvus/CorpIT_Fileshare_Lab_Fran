@@ -41,6 +41,10 @@ Medans jag satte upp allt installerade jag även Vagrant och har ansible kvar at
 
 ## Reflektioner över uppgift 2:
 
+Att arbeta med Vagrant blir roligt, det är nog det enda jag kan tänka. 
+Jag använder den Vagrant innehåll som gick igenom under lektion, tar bort de rader som inte tillhör windows och byter ut IP-adresserna till de jag väljer.
+Jag har satt upp tre maskiner på filen, en för nfs och två klienter.
+
 ## Reflektioner över uppgift 3:
 
 ## Reflektioner över uppgift 4:
