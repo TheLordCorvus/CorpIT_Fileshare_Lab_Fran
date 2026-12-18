@@ -1,3 +1,5 @@
+# Reflektioner över uppgifterna
+
 ## reflektioner över uppsättning,  uppgift 1:
 
 Har valt att utföra labben hos stationära dator. 
@@ -37,3 +39,8 @@ Ligger dock dåligt med tid så jag hoppas att jag hinner bli klar med allt plus
 
 Medans jag satte upp allt installerade jag även Vagrant och har ansible kvar att fixa. Jag passar även på att gå igenom lektions repositoryn.
 
+## Reflektioner över uppgift 2:
+
+## Reflektioner över uppgift 3:
+
+## Reflektioner över uppgift 4:
