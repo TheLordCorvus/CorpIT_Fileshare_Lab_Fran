@@ -24,3 +24,10 @@ När setup blev klar så kollar jag av status på maskinerna:
 
 ![vagrant-status](Images/vagrant-status.png)
 
+## Vagrant
+
+Vagrant är ett verktyg som gör att man kan skapa och styra virtuella maskiner utifrån textil, det är alltså en
+IaC (Infastructure as Code) som underlättar i sig skapelsen av VM.
+Genom att använda en Box som är en Image av en färdig VM som blir en slags mall då maskinen är färdigbyggd.
+Vagrant tar då och och laddar ner boxen från URL:en man anger i filen, och den skapar kopior med de konfigurations definitioner man anger i filen.
+
