@@ -33,13 +33,19 @@ VBoxManage clonevm "Corp-IT" --name "nfs-klient1" --register
 VBoxManage clonevm "Corp-IT" --name "nfs-klient2" --register
 ```
 ![Kloning1](Images/VBoxManage1.png)
+
 ![Kloning2](Images/VBoxManage3.png)
+
 Därefter sänkt hårddisken på den första VM och döpt om den:
+
 ```bash
 VBoxManage modifyvm "Corp-IT" --name "Corp-IT-nfs-server" --memory 1024
 ```
+
 ![Modifiering](Images/VBoxManage5.png)
+
 Lista på VMs
+
 ![VM-List](Images/VBoxManage4.png)
 
 ## Konfigurering av klonade VM
