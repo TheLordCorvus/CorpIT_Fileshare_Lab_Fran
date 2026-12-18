@@ -70,18 +70,23 @@ en sudo vim fil skrevs för /etc/exports med följande kommando:
 sudo exportfs -rav #aktiverar filen
 ```
 ![Server-share-config](Images/server-side-share.png)
+
 - därefter tilläts nfs server att vara aktivt för att därefter kunna exportera
+
 ```bash
 sudo systemctl enable --now nfs-server
 ```
+
 ![Server-nfs-status](Images/nfs-server-status.png)
 
 - brandväggen öppnades för nfs service
+
 ```bash
 sudo firewall-cmd --permanent --add-service=nfs
 sudo firewall-cmd --reload
 ```
 - Därefter gjordes ungefär samma sak fast hos klienterna:
+
 ```bash
 sudo mkdir -p /mnt/share
 sudo mount -t nfs 192.168.56.10:/srv/share /mnt/share #här kopplas kommunikationen mellan serverns /srv/share till klienternas /mnt/share
@@ -91,10 +96,13 @@ df -h /mnt/share # visar vad som är monterat, i det här fallet filsystemet fö
 
 -Slutligen efter att alla blev klara med sina nya hostnamn, och ip-adresser, var det dags att testa kommunikationen mellan de tre maskiner.
 - Hos servern skapades en text fil med echo
+
 ```bash
 echo "Hej från servern" > /srv/share/test1.txt
 ```
+
 som lästes med använding av cat hos klienten
+
 ```bash
 cat /mnt/share/test1.txt
 
@@ -102,9 +110,13 @@ cat /mnt/share/test1.txt
 
 echo "Svar på meddelande från klient1" > /mnt/share/test2.txt
 ```
+
 ![Test_Shared_File1](Images/test_shared_file1.png)
+
 ![Test_Shared_File2](Images/test_shared_file2.png)
+
 - Efter att kollat att det fungerat hos alla, med 3 test textfiler, skapades en sista som användes för att få fram svar från båda i en och samma.
+
 ![Shared_Message_File](Images/sharedfileMessage.png)
 
 
