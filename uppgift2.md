@@ -22,5 +22,5 @@ Viktigt: för att använda kommandot korrekt i VSCode så gjorde jag cd -> vagra
 
 När setup blev klar så kollar jag av status på maskinerna:
 
-![vagrant-status](Images/vagrant-status.png
+![vagrant-status](Images/vagrant-status.png)
 
